@@ -30,7 +30,7 @@ Once you have rebooted, you will see the IP address to your raspberry pi on the 
 
 # Decently easy - keyboard and screen connected - fixed IP
 
-Edit your /etc/network/interfaces file and configure the wifi statically in the wlan0 config. If you for example want to set up 192.168.1.66 as your fixed IP, you most likely only have to change the "wpa-ssid" and "wpa-psk" lines.
+Edit your /etc/network/interfaces file and configure the wifi statically in the wlan0 config. If you for example want to set up 192.168.1.66 as your fixed IP, you most likely only have to change the "wpa-ssid" and "wpa-psk" lines. With this configuration you don't have to touch /etc/wpa_supplicant/wpa_supplicant.conf
 
 ```
 # Include files from /etc/network/interfaces.d:
