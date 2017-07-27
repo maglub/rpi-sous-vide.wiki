@@ -5,6 +5,7 @@ Here I will describe a few ways to configure wifi on your raspberry pi.
 * Easy - keyboard and screen connected - DHCP
 * Decently easy - keyboard and screen connected - fixed IP
 * Not very easy - headless setup - DHCP
+* Not very easy - wpa config with roaming
 
 Pick one of these ways.
 
@@ -78,3 +79,12 @@ network={
 Once your raspberry pi has booted, it will have copied this file into /etc/wpa_supplicant/wpa_supplicant.conf, and deleted it from /boot. If you spelled your ssid correctly and remembered your password, you will now be able to figure out the IP address by looking in your home router's device list for your raspberry pi.
 
 You can do this over and over again, if you bring the raspberry pi to a place with a different wifi configuration.
+
+# Not very easy - wpa config with roaming
+
+Sometimes you have your raspberry pi in a place where it sometimes lose its wifi connection. Or that you would like to move your raspberry pi around between different SSIDs. The normal way of configuring wifi (using wpa_supplicant.conf) will sometimes require you to reboot the raspberry pi if it loses the wifi connection, even if it only loses it briefly.
+
+The solution is to reference the wpa_supplicant.conf with the "wpa-roam" option in /etc/network/interfaces
+
+* READ FIVE TIMES!!! /etc/network/interfaces will be referencing wpa_supplicant.conf through "wpa-roam" instead of "wpa-conf". This is usually the pitfall.
+* /etc/network/interfaces can have a list of named networks with different configuration
