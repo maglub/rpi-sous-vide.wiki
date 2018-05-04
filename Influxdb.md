@@ -20,6 +20,12 @@ You can re-run the installation script at any time if you are unsure that the in
 
 ```
 pi@raspberrypi:~/rpi-sous-vide $ influx
+> show databases;
+name: databases
+name
+----
+smoker
+_internal
 > use smoker;
 > show series;
 key
