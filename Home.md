@@ -10,4 +10,4 @@ Here I will put more info about:
 # FAQ
 
 * [How do I set up the Raspberry Pi to connect to my wifi?](setup-wifi)
-* [How do I generate device aliases?)(setup-device-aliases)
+* [How do I generate device aliases?](setup-device-aliases)
