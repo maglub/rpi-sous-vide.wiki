@@ -1,0 +1,20 @@
+# Introduction
+
+Device aliases are just a simple mapping between the device paths and easy to remember names.
+
+* Example
+
+```
+pi@smoker-r001wue:~/rpi-sous-vide $ cat conf/aliases.conf 
+/sys/bus/w1/devices/28-0000054dd803;smoker-temp
+/sys/bus/w1/devices/28-0000054e25dd;air-temp
+/sys/bus/w1/devices/28-0000054e64c2;smoke-generator-temp
+```
+
+The script that generates these aliases looks in /sys/bus/w1/devices for devices that start with "28", indicating that they are DS18b20 thermometers. It is not possible to put this alias generation in the setup.sh script, since we are changing the configuration in a way that requires a reboot of the raspberry pi before we can see any one wire devices.
+
+* Creating the alias file:
+
+```
+pi@smoker-r001wue:~/rpi-sous-vide $ ./bin/genAliases | tee conf/aliases.conf
+```
