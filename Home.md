@@ -5,6 +5,8 @@ Here I will put more info about:
 * Setup and installation
 * Tips and tricks, when building the hardware
 
+* [Influxdb](Influxdb)
+
 # FAQ
 
 * [How do I set up the Raspberry Pi to connect to my wifi?](setup-wifi)
