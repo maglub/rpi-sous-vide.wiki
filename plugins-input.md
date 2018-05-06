@@ -46,6 +46,8 @@ Required parameters:
 * --setup => will set up the environment for the script, exiting with return code 0 if ok
 * --info => one-liner, describing what the script is doing, exiting with return code 0
 
+If you don't implement the "--info" parameter, the web gui might hang indefinitely in the /config page, since it will call all plugins with "--info".
+
 # input-available
 
 ## input-18b20
