@@ -7,6 +7,13 @@ Here I will put more info about:
 
 * [Influxdb](Influxdb)
 
+# Documentation
+
+* [Plugins - Input](plugins-input)
+* [Plugins - Control](plugins-control)
+* [Plugins - Output](plugins-output)
+* [Plugins - Logging](plugins-logging)
+
 # FAQ
 
 * [How do I set up the Raspberry Pi to connect to my wifi?](setup-wifi)
