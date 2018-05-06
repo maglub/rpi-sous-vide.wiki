@@ -34,7 +34,7 @@ pi@smoker-r001wue:~/rpi-sous-vide $ ls -la bin/input
 lrwxrwxrwx 1 pi pi 27 Jul  8  2017 bin/input -> input-available/input-18b20
 ```
 
-Any input script should be able to perform the setup needed for the script to function. I.e if you use 1wire devices connected directly to the raspberry pi, you will need to enable the "dtoverylay=w1-gpio" in /boot/config.txt and reboot.
+It is mandatory that an input script is able to perform the setup needed for the script to function when called with the "--setup" parameter. I.e if you use 1wire devices connected directly to the raspberry pi, you will need to enable the "dtoverylay=w1-gpio" in /boot/config.txt and reboot. It is also mandatory that an input script implement the "--info" command line parameter.
 
 Required parameters:
 
