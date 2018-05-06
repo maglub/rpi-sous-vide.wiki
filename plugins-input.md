@@ -26,13 +26,21 @@ lrwxrwxrwx  1 pi   pi     36 May  4 22:35 temperature.smoker-temp -> /dev/shm/te
 
 # Structure
 
+* All available input scripts are located in bin/input-available.
+* The enabled input script is a symlink, bin/input, to one of the scripts in bin/input-available
+
+```
+pi@smoker-r001wue:~/rpi-sous-vide $ ls -la bin/input
+lrwxrwxrwx 1 pi pi 27 Jul  8  2017 bin/input -> input-available/input-18b20
+```
+
 Any input script should be able to perform the setup needed for the script to function. I.e if you use 1wire devices connected directly to the raspberry pi, you will need to enable the "dtoverylay=w1-gpio" in /boot/config.txt and reboot.
 
 Required parameters:
 
 * --setup => will set up the environment for the script, exiting with return code 0 if ok
 * --info => one-liner, describing what the script is doing, exiting with return code 0
- 
+
 # input-available
 
 ## input-18b20
